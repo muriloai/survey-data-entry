@@ -7,7 +7,7 @@ Sistema de coleta, digitação ágil e tabulação de pesquisas estruturadas.
 O projeto nasceu em **2014** para resolver um gargalo real de digitação de formulários físicos aplicados em campo, substituindo processos lentos por uma interface orientada a atalhos de teclado com operação simultânea em rede.
 
 - Leia a história completa em [docs/HISTORIA.md](docs/HISTORIA.md).
-- O código-fonte e os scripts originais de 2014 estão preservados em [`docs/sistema-versao-2014/`](docs/sistema-versao-2014/).
+- O código-fonte e os scripts originais de 2014 estão preservados em [`docs/historia/sistema-versao-2014/`](docs/historia/sistema-versao-2014/).
 
 ## Futuro da solução
 
